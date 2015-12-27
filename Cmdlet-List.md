@@ -1,7 +1,6 @@
 The DSInternals PowerShell Module currently contains these cmdlets:
 
-Offline AD Database Access
---------------------------
+## Offline AD Database Access
 - Get-ADDBAccount
 - Get-ADDBDomainController
 - Get-BootKey
@@ -13,27 +12,23 @@ Offline AD Database Access
 - Set-ADDBBootKey
 - Remove-ADDBObject
 
-Online AD Database Access
---------------------------
+## Online AD Database Access
 - Get-ADReplAccount
 - Get-ADReplBackupKey
 - Set-SamAccountPasswordHash
 
-Password Hash Calculation
--------------------------
+## Password Hash Calculation
 - ConvertTo-NTHash
 - ConvertTo-LMHash
 - ConvertTo-OrgIdHash
 
-Password Decryption
--------------------
+## Password Decryption
 - ConvertFrom-ADManagedPasswordBlob
 - ConvertFrom-UnicodePassword
 - ConvertTo-UnicodePassword
 - ConvertFrom-GPPrefPassword
 - ConvertTo-GPPrefPassword
 
-Miscellaneous
----------------
+## Miscellaneous
 - ConvertTo-Hex
 - Save-DPAPIBlob
