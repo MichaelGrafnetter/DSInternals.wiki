@@ -21,5 +21,6 @@ I have published a series of articles about the DSInternals module on [my blog](
 ## Related Projects
 
 - [Mimikatz](https://github.com/gentilkiwi/mimikatz) - The No.1 tool for pass-the-hash attacks. Can be used in combination with the DSInternals module.
+- [NTDSXtract](https://github.com/csababarta/ntdsxtract) - A framework for ntds.dit parsing written in Python.
 - [Get-bADpasswords](https://github.com/ZilentJack/Get-bADpasswords) - Uses the DSInternals module.
 - [Esent Workbench](https://bitbucket.org/gfkeogh/esentworkbench/wiki/Home) - Great tool for displaying the structure of ntds.dit files.
