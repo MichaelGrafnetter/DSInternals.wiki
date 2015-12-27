@@ -4,6 +4,11 @@
 The DSInternals PowerShell Module exposes several internal and undocumented features of Active Directory. I have created it in my spare time and I am using it during my lectures to demonstrate how Active Directory works internally.
 
 ## Documentation
+Getting started:
+- [[Installing the DSInternals Module|Installation]]
+- [[List of Cmdlets|Cmdlet-List]]
+- [[Building the Module from Source Codes|Build-Process]]
+- [[Contributing to the Project|Contributing]]
 
 I have published a series of articles about the DSInternals module on [my blog](https://www.dsinternals.com/en/list-of-cmdlets-in-the-dsinternals-module/). Here are a few of them:
 
