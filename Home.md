@@ -1,7 +1,9 @@
 # DSInternals PowerShell Module
 
 ## Introduction
-The DSInternals PowerShell Module exposes several internal and undocumented features of Active Directory. I have created it in my spare time and I am using it during my lectures to demonstrate how Active Directory works internally.
+The DSInternals PowerShell Module exposes several internal and undocumented features of Active Directory. These include ntds.dit file manipulation, replication client, NT hash injection and hash calculation.
+
+I have created it in my spare time and I am using it during my lectures to demonstrate how Active Directory works internally. The code has therefore many flaws and I could do better if I had more free time. ;-)
 
 ## Documentation
 Getting started:
@@ -20,7 +22,7 @@ I have published a series of articles about the DSInternals module on [my blog](
 
 ## Related Projects
 
-- [Mimikatz](https://github.com/gentilkiwi/mimikatz) - The No.1 tool for pass-the-hash attacks. Can be used in combination with the DSInternals module.
+- [Mimikatz](https://github.com/gentilkiwi/mimikatz) - The No.1 tool for pass-the-hash attacks. Can use the credentials extracted by the DSInternals module to do some nasty stuff.
 - [NTDSXtract](https://github.com/csababarta/ntdsxtract) - A framework for ntds.dit parsing written in Python.
-- [Get-bADpasswords](https://github.com/ZilentJack/Get-bADpasswords) - Uses the DSInternals module.
+- [Get-bADpasswords](https://github.com/ZilentJack/Get-bADpasswords) - Uses the DSInternals module to audit the strength of AD passwords.
 - [Esent Workbench](https://bitbucket.org/gfkeogh/esentworkbench/wiki/Home) - Great tool for displaying the structure of ntds.dit files.
