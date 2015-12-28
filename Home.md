@@ -18,6 +18,7 @@ I have published a series of articles about the DSInternals module on [my blog](
 - [Retrieving Active Directory Passwords Remotely](https://www.dsinternals.com/en/retrieving-active-directory-passwords-remotely/)
 - [Detecting Weak Active Directory Passwords] (https://www.dsinternals.com/en/detecting-weak-active-directory-passwords/)
 - [Retrieving DPAPI Backup Keys from Active Directory](https://www.dsinternals.com/en/retrieving-dpapi-backup-keys-from-active-directory/)
+- [Retrieving Cleartext GMSA Passwords from Active Directory](https://www.dsinternals.com/en/retrieving-cleartext-gmsa-passwords-from-active-directory/)
 - [Peeking into the Active Directory Database](https://www.dsinternals.com/en/peeking-into-the-active-directory-database/)
 
 ## Related Projects
