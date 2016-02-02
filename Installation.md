@@ -36,4 +36,7 @@ The cmdlets can only read databases which come from Domain Controllers that are 
 - Windows Server 2008+ Schema
 
 ### Database Replication
-The cmdlets can only replicate data from Windows Server 2008+ Domain Controllers.
+The replication cmdlets have been successfully tested against domain controllers running these systems:
+- Windows Server 2003 R2
+- Windows Server 2008 R2
+- Windows Server 2012 R2
