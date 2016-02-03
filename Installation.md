@@ -31,9 +31,13 @@ The cmdlets have been tested on these operating systems:
 - Windows Server 2008 R2 (There is a known bug in this system, see the Release Notes.)
 
 ### Offline ntds.dit Access
-The cmdlets can only read databases which come from Domain Controllers that are compliant with these requirements:
-- Windows Server 2003+ Domain Functional Level 
-- Windows Server 2008+ Schema
+The cmdlets have been successfully tested on databases retrieved from these systems:
+- Windows Server 2003 R2
+- Windows Server 2008 R2
+- Windows Server 2012 R2
+
+### Offline adamntds.dit Access
+Account retrieval and manipulation is currently not supported on ADAM / AD LDS databases. DC info and schema retrieval should work.
 
 ### Database Replication
 The replication cmdlets have been successfully tested against domain controllers running these systems:
