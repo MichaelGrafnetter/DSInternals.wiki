@@ -1,8 +1,13 @@
 ## Development Environment
-If want to build the module from source codes yourself, you need to install these programs first:
-- Microsoft Visual Studio 2013
-- Windows Management Framework 5+
-- (Optional) Git for Windows
+If you want to build the module from source codes yourself, you need to install these programs first:
+- [Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) 2013 or 2015 with these features installed:
+   * Common Tools for Visual C++
+   * PowerShell Tools for Visual Studio (optional)
+   * Git for Windows (optional)
+   * GitHub Extension for Visual Studio (optional)
+- Windows Management Framework 5 [RTM](https://www.microsoft.com/en-us/download/details.aspx?id=50395) or [Production Preview](https://www.microsoft.com/en-us/download/details.aspx?id=48729)
+
+For now, we don't use C# 6 in order maintain compatibility with Visual Studio 2013.
 
 ## Build Steps
 1. Install the prerequisities.
