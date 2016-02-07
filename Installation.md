@@ -21,14 +21,15 @@ Since PowerShell 5, you can install the DSInternals module directly from the off
 ### Windows PowerShell
 - Windows Management Framework 3+
 - 64-bit or 32-bit PowerShell Host
-- .NET Framework 4.5+
+- .NET Framework 4.5.1+
 
 ### Operating System
 The cmdlets have been tested on these operating systems:
 - Windows Server 2012 R2
+- Windows Server 2008 R2
 - Windows 10 64-bit
 - Windows 8.1 64-bit
-- Windows Server 2008 R2 (There is a known bug in this system, see the Release Notes.)
+- Windows 7 64-bit
 
 ### Offline ntds.dit Access
 The cmdlets have been successfully tested on databases retrieved from these systems:
@@ -44,3 +45,4 @@ The replication cmdlets have been successfully tested against domain controllers
 - Windows Server 2003 R2
 - Windows Server 2008 R2
 - Windows Server 2012 R2
+- Windows Server 2016 TP4
