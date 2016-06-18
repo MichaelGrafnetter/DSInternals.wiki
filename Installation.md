@@ -25,6 +25,7 @@ Since PowerShell 5, you can install the DSInternals module directly from the off
 
 ### Operating System
 The cmdlets have been tested on these operating systems:
+- Windows Server 2016 TP5
 - Windows Server 2012 R2
 - Windows Server 2008 R2
 - Windows 10 64-bit
