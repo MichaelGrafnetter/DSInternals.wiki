@@ -36,6 +36,7 @@ The cmdlets have been successfully tested on databases retrieved from these syst
 - Windows Server 2003 R2
 - Windows Server 2008 R2
 - Windows Server 2012 R2
+- Windows Server 2016 TP5
 
 ### Offline adamntds.dit Access
 Account retrieval and manipulation is currently not supported on ADAM / AD LDS databases. DC info and schema retrieval should work.
@@ -45,4 +46,4 @@ The replication cmdlets have been successfully tested against domain controllers
 - Windows Server 2003 R2
 - Windows Server 2008 R2
 - Windows Server 2012 R2
-- Windows Server 2016 TP4
+- Windows Server 2016 TP5
