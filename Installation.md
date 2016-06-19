@@ -31,6 +31,8 @@ The cmdlets have been tested on these operating systems:
 - Windows 10 64-bit
 - Windows 8.1 64-bit
 - Windows 7 64-bit
+- Windows PE 5
+- Windows PE 10
 
 ### Offline ntds.dit Access
 The cmdlets have been successfully tested on databases retrieved from these systems:
