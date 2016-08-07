@@ -5,7 +5,7 @@ If you want to build the module from source codes yourself, you need to install 
    * PowerShell Tools for Visual Studio (optional)
    * Git for Windows (optional)
    * GitHub Extension for Visual Studio (optional)
-- Windows Management Framework 5 [RTM](https://www.microsoft.com/en-us/download/details.aspx?id=50395) or [Production Preview](https://www.microsoft.com/en-us/download/details.aspx?id=48729)
+- [Windows Management Framework 5](https://www.microsoft.com/en-us/download/details.aspx?id=50395).
 
 For now, we don't use C# 6 in order maintain compatibility with Visual Studio 2013.
 
