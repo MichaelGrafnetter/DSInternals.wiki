@@ -1,4 +1,4 @@
-The DSInternals PowerShell Module currently contains these cmdlets:
+Up-to-date list of cmdlets is maintained at the [DSInternals blog](https://www.dsinternals.com/en/list-of-cmdlets-in-the-dsinternals-module/).
 
 ## Offline AD Database Access
 - Get-ADDBAccount
@@ -19,6 +19,7 @@ The DSInternals PowerShell Module currently contains these cmdlets:
 
 ## Password Hash Calculation
 - ConvertTo-NTHash
+- ConvertTo-NTHashDictionary
 - ConvertTo-LMHash
 - ConvertTo-OrgIdHash
 
@@ -30,5 +31,6 @@ The DSInternals PowerShell Module currently contains these cmdlets:
 - ConvertTo-GPPrefPassword
 
 ## Miscellaneous
+- Test-PasswordQuality
 - ConvertTo-Hex
 - Save-DPAPIBlob
