@@ -1,4 +1,4 @@
-Up-to-date list of cmdlets is maintained at the [DSInternals blog](https://www.dsinternals.com/en/list-of-cmdlets-in-the-dsinternals-module/).
+Up-to-date list of cmdlets and their description is maintained at the [DSInternals blog](https://www.dsinternals.com/en/list-of-cmdlets-in-the-dsinternals-module/).
 
 ## Offline AD Database Access
 - Get-ADDBAccount
