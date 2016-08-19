@@ -1,7 +1,7 @@
 # DSInternals PowerShell Module
 
 ## Introduction
-The DSInternals PowerShell Module exposes several internal and undocumented features of Active Directory. These include ntds.dit file manipulation, replication client, NT hash injection and hash calculation.
+The DSInternals PowerShell Module exposes several internal and undocumented features of Active Directory. These include password auditing, ntds.dit file manipulation, replication client, NT hash injection and hash calculation.
 
 I have created it in my spare time and I am using it during my lectures to demonstrate how Active Directory works internally. The code has therefore many flaws and I could do better if I had more free time. ;-)
 
