@@ -26,5 +26,4 @@ I have published a series of articles about the DSInternals module on [my blog](
 
 - [Mimikatz](https://github.com/gentilkiwi/mimikatz) - The No.1 tool for pass-the-hash attacks. Can use the credentials extracted by the DSInternals module to do some nasty stuff.
 - [NTDSXtract](https://github.com/csababarta/ntdsxtract) - A framework for ntds.dit parsing written in Python.
-- [Get-bADpasswords](https://github.com/ZilentJack/Get-bADpasswords) - Uses the DSInternals module to audit the strength of AD passwords.
 - [Esent Workbench](https://bitbucket.org/orthoprog/esentworkbench/wiki/Home) - Great tool for displaying the structure of ntds.dit files.
