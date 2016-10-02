@@ -5,6 +5,7 @@ Up-to-date list of cmdlets and their description is maintained at the [DSInterna
 - Get-ADDBDomainController
 - Get-BootKey
 - Get-ADDBBackupKey
+- Get-ADDBKdsRootKey
 - Get-ADDBSchemaAttribute
 - Add-ADDBSidHistory
 - Set-ADDBPrimaryGroup
